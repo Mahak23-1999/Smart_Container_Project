@@ -1,0 +1,122 @@
+
+body {
+  margin: 0;
+  font-family: Inter;
+  background: #0a0f1c;
+  color: white;
+}
+
+/* DASHBOARD LAYOUT */
+.dashboardLayout {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.menu p {
+  margin: 15px 0;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+/* MAIN */
+.mainArea {
+  flex: 1;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statusBar span {
+  margin-left: 10px;
+}
+
+.statusBar .danger {
+  color: #ef4444;
+}
+
+.statusBar .ok {
+  color: #22c55e;
+}
+
+/* TABS */
+.tabs button {
+  margin: 10px;
+  padding: 8px 12px;
+  background: #1e293b;
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* CARD */
+.glassCard {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* BADGES */
+.badge {
+  padding: 4px 8px;
+  font-size: 10px;
+  border-radius: 6px;
+}
+
+.dangerBadge {
+  background: #ef4444;
+}
+
+.okBadge {
+  background: #22c55e;
+}
+
+/* PROGRESS */
+.progressBar {
+  height: 8px;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: #6366f1;
+}
+
+/* WARNING */
+.warningText {
+  color: #ef4444;
+  font-size: 12px;
+}
